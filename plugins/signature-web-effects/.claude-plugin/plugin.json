@@ -1,0 +1,9 @@
+{
+  "name": "signature-web-effects",
+  "version": "1.0.0",
+  "description": "Ten hand-crafted website effects (liquid cursor reveal, 3D page flythrough, object click momentum, particle disintegration, genie scroll, 3D product flip, hyperspace tunnel, clip-path reveal, cylinder carousel, agentic build) with fallbacks, performance budgets and verification steps.",
+  "author": { "name": "hyperdargo" },
+  "homepage": "https://github.com/hyperdargo/ClaudeSkillAndPluginsWithMasterPrompt",
+  "repository": "https://github.com/hyperdargo/ClaudeSkillAndPluginsWithMasterPrompt",
+  "keywords": ["web", "animation", "webgl", "three.js", "gsap", "scroll", "effects"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "hyperdargo-skills",
+  "owner": { "name": "hyperdargo" },
+  "metadata": {
+    "description": "Plugins published from the ClaudeSkillAndPluginsWithMasterPrompt collection.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "signature-web-effects",
+      "source": "./plugins/signature-web-effects",
+      "description": "Ten signature website effects with implementation recipes, fallbacks and verification.",
+      "version": "1.0.0",
+      "category": "frontend"
+    }
+  ]
+}

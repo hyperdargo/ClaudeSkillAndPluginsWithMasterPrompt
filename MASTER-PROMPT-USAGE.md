@@ -1,6 +1,6 @@
 # Use the master prompt
 
-[MASTER-PROMPT.md](MASTER-PROMPT.md) contains the v3.0 website and software engineering standard.
+[MASTER-PROMPT.md](MASTER-PROMPT.md) contains the v3.1 website and software engineering standard.
 
 ## Direct use
 

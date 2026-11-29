@@ -1,14 +1,15 @@
 # Claude Skills, Plugins & Master Prompt
 
-A browsable collection of **321 skill folders**, **18 Codex platform skill packages**, **8 Claude plugin installation guides**, and a **v3.0 master engineering prompt**.
+A browsable collection of **322 skill folders**, **18 Codex platform skill packages**, **9 Claude plugins** (8 upstream install guides + 1 shipped here), a **website effects library**, and a **v3.1 master engineering prompt**.
 
-Snapshot: **14 November 2026**. Counts reflect files in this repository, not the skills activated by any particular assistant session.
+Snapshot: **29 November 2026**. Counts reflect files in this repository, not the skills activated by any particular assistant session.
 
 ## Start here
 
 - [Browse every skill and its source](CATALOG.md)
 - [Install without overwriting custom skills](INSTALL.md)
 - [Use the master prompt](MASTER-PROMPT-USAGE.md)
+- [Website effects that don't feel like AI slop](WEBSITE-EFFECTS.md)
 - [Install Claude plugins](plugins/README.md)
 - [Understand Codex packages and compatibility](platform-skills/README.md)
 - [Read attribution and licensing](CREDITS.md)
@@ -26,19 +27,22 @@ The installer requires Python 3.9+ and skips existing folders. Use `--skill NAME
 
 | Location | Contents |
 | --- | --- |
-| [skills/](skills/) | 321 skill folders, including scripts, references and assets where supplied |
+| [skills/](skills/) | 322 skill folders, including scripts, references and assets where supplied |
 | [platform-skills/](platform-skills/) | 18 platform-dependent Codex packages, kept out of the default installer |
-| [plugins/](plugins/) | Eight existing Claude plugin installation guides |
-| [MASTER-PROMPT.md](MASTER-PROMPT.md) | The preserved v3.0 website and software engineering standard |
+| [plugins/](plugins/) | Eight upstream plugin install guides plus the in-repo `signature-web-effects` plugin |
+| [WEBSITE-EFFECTS.md](WEBSITE-EFFECTS.md) | Ten signature website effects with reference sites and build recipes |
+| [.claude-plugin/](.claude-plugin/) | Marketplace manifest: `/plugin marketplace add hyperdargo/ClaudeSkillAndPluginsWithMasterPrompt` |
+| [MASTER-PROMPT.md](MASTER-PROMPT.md) | The v3.1 website and software engineering standard (adds §21.1 Signature Effects Library) |
 | [CATALOG.md](CATALOG.md) | Clickable skill and package inventory |
 | [catalog.json](catalog.json) | Package IDs, paths, local provenance, recorded upstream URLs and hashes |
-| [archive/](archive/) | Earlier master prompt |
+| [archive/](archive/) | Earlier master prompts (v1, v3.0) |
 | [scripts/](scripts/) | Non-overwriting installer and catalog verification |
 
 ## Pick a small starting set
 
 - **Website:** `master-website-engineering`, one design skill, and `responsive-web-design`.
 - **Animation:** `animate`, `animation-vocabulary`, and `review-animations`.
+- **Signature effects:** `signature-web-effects` (liquid cursor, flythrough, physics objects, particles, genie scroll, product flip, hyperspace tunnel, clip-path reveal, cylinder carousel, agentic build).
 - **Engineering:** `planning-and-task-breakdown`, `incremental-implementation`, and `code-review-and-quality`.
 - **Codebase exploration:** `graphify` or the `understand` family.
 

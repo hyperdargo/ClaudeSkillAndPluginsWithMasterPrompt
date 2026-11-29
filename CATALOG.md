@@ -1,6 +1,6 @@
 # Skill catalog
 
-Snapshot: 2026-11-14. Each link opens the complete skill folder. The JSON catalog includes source locations, recorded upstream URLs, and SKILL.md hashes.
+Snapshot: 2026-11-29. Each link opens the complete skill folder. The JSON catalog includes source locations, recorded upstream URLs, and SKILL.md hashes.
 
 Host compatibility has not been runtime-tested. `platform-skills/` requires the corresponding Codex tools or plugin. Repository links mentioned in skill text are not automatically treated as package origins.
 
@@ -271,6 +271,7 @@ Host compatibility has not been runtime-tested. `platform-skills/` requires the 
 | `session-management` | [skills/session-management](skills/session-management/) | Not recorded; see local source in catalog.json |
 | `shadcn-vue` | [skills/shadcn-vue](skills/shadcn-vue/) | Not recorded; see local source in catalog.json |
 | `shipping-and-launch` | [skills/shipping-and-launch](skills/shipping-and-launch/) | Not recorded; see local source in catalog.json |
+| `signature-web-effects` | [skills/signature-web-effects](skills/signature-web-effects/) | Not recorded; see local source in catalog.json |
 | `slideshow` | [skills/slideshow](skills/slideshow/) | [Source](https://github.com/heygen-com/hyperframes.git) |
 | `source-driven-development` | [skills/source-driven-development](skills/source-driven-development/) | Not recorded; see local source in catalog.json |
 | `spec-driven-development` | [skills/spec-driven-development](skills/spec-driven-development/) | Not recorded; see local source in catalog.json |

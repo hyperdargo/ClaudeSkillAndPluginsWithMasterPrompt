@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-14",
+  "snapshot_date": "2026-11-29",
   "note": "Local filesystem inventory, not a claim that every skill is active in a session. Upstream URLs are recorded installer metadata; referenced repositories are not verified origins.",
   "skills": [
     {
@@ -2030,7 +2030,7 @@
       "upstream": null,
       "upstream_skill_path": null,
       "referenced_repositories": [],
-      "sha256": "9ee657f103ad508d0729f7dee59ef008c865d623aa3c8b3175801f5c196a22cf",
+      "sha256": "5be6ece69926bf468edb54c5e8737cc7d207e60719e4be4d32d6effd6bd76036",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
@@ -2998,6 +2998,17 @@
       "upstream_skill_path": null,
       "referenced_repositories": [],
       "sha256": "af610cf4892db7eab2e91c899e33feba90e1000bac4528b2f8dde930816ac125",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
+      "id": "signature-web-effects",
+      "path": "skills/signature-web-effects",
+      "kind": "skill",
+      "source": "existing repository",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "b9695baa9f3167260a0f920756efa11f3212c3fb107a1b48bbadd4eb9b054e4f",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {

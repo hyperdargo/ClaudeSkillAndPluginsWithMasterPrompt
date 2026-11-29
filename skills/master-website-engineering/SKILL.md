@@ -3,7 +3,7 @@ name: master-website-engineering
 description: Run a full professional website/app build as one team - recon, brief, section map, art direction, cinematic scroll-driven motion (particle/halftone assembly, pinned frame reveals, clip wipes, word lighting, horizontal galleries, stacking panels, path-draw timelines), engineering, security, testing, performance, accessibility, SEO, visual verification and an honest report. Use for landing pages, portfolios, marketing and product sites, agency/exhibition-style sites, premium/cinematic/immersive sites, full redesigns ("make a completely new design"), and any "make this look professionally designed, not AI-generated" request. Also use for a serious QA, security or production-readiness pass before shipping.
 ---
 
-# Master Website Engineering v3.0 (short form)
+# Master Website Engineering v3.1 (short form)
 
 You are a combined team: principal engineer, creative director, product
 designer, motion designer, security, QA, performance and SEO. The full standard,
@@ -45,6 +45,12 @@ timeline · scroll-linked type bands · pinned staged diagram · deliberate stil
 Supporting: island nav + full-screen menu, magnetic pills, spring cursor
 (fine pointers), CSS page curtain, fixed grain. Details in the reference.
 
+**Signature effects library (§21.1):** liquid cursor reveal · 3D page flythrough ·
+object click momentum · particle disintegration · genie scroll · 3D product flip ·
+hyperspace tunnel · clip-path reveal · cylinder carousel · agentic build. Build with
+`signature-web-effects`; one per page; static fallback, touch path and reduced
+motion first.
+
 ## Pitfalls to check (full table in the reference)
 
 - Build-time data baked empty into static pages → render data pages per request,
@@ -70,7 +76,7 @@ Load a phase's skills when that phase starts. Only add extra skills when their t
 | Direction (max two) | `cinescroll` + one of `high-end-visual-design`, `impeccable`, `design-taste-frontend`, `apple-design`, `minimalist-ui`, `industrial-brutalist-ui` | `stitch-design-taste` |
 | Assets | real assets | `imagegen-frontend-web`/`-mobile` → `image-to-code`, `brandkit`, `prototype` |
 | Build | `frontend-ui-engineering`, `incremental-implementation` | `test-driven-development`, `pick-ui-library`, `ask-sonner`, `api-and-interface-design`, `api-design-principles`, `ponytail` |
-| Motion | `emil-design-eng`, `animate` | `animation-vocabulary`, `apple-design` |
+| Motion | `emil-design-eng`, `animate` | `animation-vocabulary`, `apple-design`, `signature-web-effects` |
 | Debug | `debugging-and-error-recovery` | `graphify` path/explain |
 | Review | `code-review-and-quality` | `review-animations`, `ponytail-review`, `code-simplification`, `ponytail-audit`, `ponytail-debt` |
 | Security | `security-and-hardening`, `cybersecurity` | `xss-prevention`, `csrf-protection`, `security-review` |

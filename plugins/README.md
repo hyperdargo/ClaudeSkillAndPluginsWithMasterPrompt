@@ -1,13 +1,16 @@
 # Plugins
 
-Eight plugins, each with its own install page in this folder. Plugins are
-**not vendored here** — they ship their own code, dependencies and update
+Nine plugins, each with its own install page in this folder. Eight upstream
+plugins are **not vendored here** — they ship their own code, dependencies and update
 cycle, so copying them in would freeze them at one version and strip their
 upstream licenses. Install them from their marketplaces instead.
 
+The ninth, [`signature-web-effects`](signature-web-effects.md), is published from
+this repository's own marketplace (`.claude-plugin/marketplace.json`).
+
 ---
 
-## Install all eight (copy-paste)
+## Install all nine (copy-paste)
 
 Run these inside Claude Code, one line at a time:
 
@@ -15,6 +18,7 @@ Run these inside Claude Code, one line at a time:
 /plugin marketplace add jarrodwatts/claude-hud
 /plugin marketplace add https://github.com/secondsky/claude-skills.git
 /plugin marketplace add https://github.com/addyosmani/agent-skills.git
+/plugin marketplace add hyperdargo/ClaudeSkillAndPluginsWithMasterPrompt
 
 /plugin install claude-hud@claude-hud
 /plugin install cybersecurity@claude-skills
@@ -24,6 +28,7 @@ Run these inside Claude Code, one line at a time:
 /plugin install playwright@claude-skills
 /plugin install web-performance-audit@claude-skills
 /plugin install agent-skills@addy-agent-skills
+/plugin install signature-web-effects@hyperdargo-skills
 ```
 
 If `agent-skills` fails with `Could not read from remote repository`, it's
@@ -48,6 +53,7 @@ it is a single `/plugin install <name>@claude-skills`.
 | `playwright` | [playwright.md](playwright.md) | 3.9.0 | MIT | Browser automation, E2E, responsive and visual checks |
 | `web-performance-audit` | [web-performance-audit.md](web-performance-audit.md) | 3.9.0 | MIT | Core Web Vitals, bottlenecks, optimization plans |
 | `agent-skills` | [agent-skills.md](agent-skills.md) | 0.6.9 | MIT | 25 engineering-workflow skills, 9 commands, 4 reviewer agents |
+| `signature-web-effects` | [signature-web-effects.md](signature-web-effects.md) | 1.0.0 | — | Ten signature website effects + `/signature-web-effects:effect` (added 2026-11-29) |
 
 Versions are what was installed when this bundle was captured (2026-09-16;
 `agent-skills` on 2026-09-17).
@@ -55,7 +61,8 @@ Run `/plugin` to pull current releases.
 
 Sources: [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) ·
 [secondsky/claude-skills](https://github.com/secondsky/claude-skills) ·
-[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ·
+[this repo](signature-web-effects/)
 
 ---
 
@@ -89,7 +96,7 @@ cat ~/.claude/plugins/installed_plugins.json
 
 ---
 
-## Why these eight
+## Why these nine
 
 They are the QA half of [`MASTER-PROMPT.md`](../MASTER-PROMPT.md). The prompt
 refuses to call anything done without a security pass, browser QA and a
@@ -101,3 +108,6 @@ behind them and Claude can only guess.
 `agent-skills` covers the rest of the engineering: specs, plans, thin tested
 slices, debugging, review and the launch checklist. The prompt's skills router
 (§2) says which of its 25 skills applies at each phase.
+
+`signature-web-effects` backs the prompt's motion phase (§21.1): one
+signature interaction per site, built with fallbacks and verified.
