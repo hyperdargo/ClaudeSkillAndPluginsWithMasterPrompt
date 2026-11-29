@@ -14,6 +14,17 @@
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
+      "id": "agent-reach",
+      "path": "skills/agent-reach",
+      "kind": "skill",
+      "source": ".agents/skills/agent-reach",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "d1943494db08dd83b6eb6b06c0f3ecbc976222426d0562be8503ecd27d807910",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
       "id": "animate",
       "path": "skills/animate",
       "kind": "skill",
@@ -299,6 +310,17 @@
       "upstream_skill_path": null,
       "referenced_repositories": [],
       "sha256": "e8dc73f8b23d49633aac414826500f6a5c09ebb9be209b2f1d1269916f9ca642",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
+      "id": "backend-patterns",
+      "path": "skills/backend-patterns",
+      "kind": "skill",
+      "source": ".claude/skills/backend-patterns",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "229144897bded5b0ac5d39e9f3d34394234cbe6d92473a69df1a54bf211cdd5b",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
@@ -801,6 +823,17 @@
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
+      "id": "clickhouse-io",
+      "path": "skills/clickhouse-io",
+      "kind": "skill",
+      "source": ".claude/skills/clickhouse-io",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "8e0d4fd171e1ec995d642b84aeaf5843c8d6976c8d12e0a572fb807d9f351166",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
       "id": "cloudflare-agents",
       "path": "skills/cloudflare-agents",
       "kind": "skill",
@@ -1178,6 +1211,17 @@
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
+      "id": "coding-standards",
+      "path": "skills/coding-standards",
+      "kind": "skill",
+      "source": ".claude/skills/coding-standards",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "1827f282caa07d38ec64ce7bf2bbc4fc1a703080c9346e17aea731a08aafac24",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
       "id": "computer-use",
       "path": "skills/computer-use",
       "kind": "skill",
@@ -1208,6 +1252,17 @@
       "upstream_skill_path": null,
       "referenced_repositories": [],
       "sha256": "8b736cb9e55b82b265ab6ff78349c0e826e8a6df550deddf665b7fb3ff858b63",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
+      "id": "continuous-learning",
+      "path": "skills/continuous-learning",
+      "kind": "skill",
+      "source": ".claude/skills/continuous-learning",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "bcf0fe95b3b7b67c1bd59ec75cfd7fa40a9d698d0030ac14f3a45a5a98f1483d",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
@@ -1433,6 +1488,17 @@
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
+      "id": "eval-harness",
+      "path": "skills/eval-harness",
+      "kind": "skill",
+      "source": ".claude/skills/eval-harness",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "24330376cea79bb02cede9cef9b0132ac4af69f4db231e975c07ff4688e5edf9",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
       "id": "executing-plans",
       "path": "skills/executing-plans",
       "kind": "skill",
@@ -1509,6 +1575,17 @@
       "upstream_skill_path": null,
       "referenced_repositories": [],
       "sha256": "28bbb2dc7ce4b31d31a59c7ae3e6520b6fb5bbc9783bdcbc5ce1c67af01903f2",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
+      "id": "frontend-patterns",
+      "path": "skills/frontend-patterns",
+      "kind": "skill",
+      "source": ".claude/skills/frontend-patterns",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "193bfa61755991340c89e033b860fe7e84dd47ab013c844c09069e6e3543f21a",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
@@ -2933,6 +3010,17 @@
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
+      "id": "security-review",
+      "path": "skills/security-review",
+      "kind": "skill",
+      "source": ".claude/skills/security-review",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "b4fbed82c5a1741432f0da689fd96e9fa0c40011d9450ca61065dad772758494",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
       "id": "seo-keyword-cluster-builder",
       "path": "skills/seo-keyword-cluster-builder",
       "kind": "skill",
@@ -3056,6 +3144,17 @@
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
+      "id": "strategic-compact",
+      "path": "skills/strategic-compact",
+      "kind": "skill",
+      "source": ".claude/skills/strategic-compact",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "1258d7208d76af5379be4ca02d2378064a8dea689396c7599bbcdccbfb7edf03",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
       "id": "style-sampling",
       "path": "skills/style-sampling",
       "kind": "skill",
@@ -3167,6 +3266,17 @@
         "https://github.com/TanStack/table"
       ],
       "sha256": "37f92d70d6d204e8fcbfc8d085d48961baf1949c5537947c0a6f320ec512b239",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
+      "id": "tdd-workflow",
+      "path": "skills/tdd-workflow",
+      "kind": "skill",
+      "source": ".claude/skills/tdd-workflow",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "2b5f62f68752e7c21dd217c9274b23290a5b8a6d40454125a27560a905e3da92",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {
@@ -3440,6 +3550,17 @@
       "upstream_skill_path": null,
       "referenced_repositories": [],
       "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+      "compatibility": "Not runtime-tested; inspect required tools and dependencies."
+    },
+    {
+      "id": "verification-loop",
+      "path": "skills/verification-loop",
+      "kind": "skill",
+      "source": ".claude/skills/verification-loop",
+      "upstream": null,
+      "upstream_skill_path": null,
+      "referenced_repositories": [],
+      "sha256": "850ae034c334a3c88428921043d6a2b3441284ee85b4d749fa19c62194190eaa",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {

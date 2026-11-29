@@ -1,6 +1,6 @@
 # Claude Skills, Plugins & Master Prompt
 
-A browsable collection of **322 skill folders**, **18 Codex platform skill packages**, **9 Claude plugins** (8 upstream install guides + 1 shipped here), a **website effects library**, and a **v3.1 master engineering prompt**.
+A browsable collection of **333 skill folders**, **18 Codex platform skill packages**, **9 Claude plugins** (8 upstream install guides + 1 shipped here), a **website effects library**, and a **v3.1 master engineering prompt**.
 
 Snapshot: **29 November 2026**. Counts reflect files in this repository, not the skills activated by any particular assistant session.
 
@@ -27,7 +27,7 @@ The installer requires Python 3.9+ and skips existing folders. Use `--skill NAME
 
 | Location | Contents |
 | --- | --- |
-| [skills/](skills/) | 322 skill folders, including scripts, references and assets where supplied |
+| [skills/](skills/) | 333 skill folders, including scripts, references and assets where supplied |
 | [platform-skills/](platform-skills/) | 18 platform-dependent Codex packages, kept out of the default installer |
 | [plugins/](plugins/) | Eight upstream plugin install guides plus the in-repo `signature-web-effects` plugin |
 | [WEBSITE-EFFECTS.md](WEBSITE-EFFECTS.md) | Ten signature website effects with reference sites and build recipes |
@@ -45,8 +45,15 @@ The installer requires Python 3.9+ and skips existing folders. Use `--skill NAME
 - **Signature effects:** `signature-web-effects` (liquid cursor, flythrough, physics objects, particles, genie scroll, product flip, hyperspace tunnel, clip-path reveal, cylinder carousel, agentic build).
 - **Engineering:** `planning-and-task-breakdown`, `incremental-implementation`, and `code-review-and-quality`.
 - **Codebase exploration:** `graphify` or the `understand` family.
+- **Everyday engineering:** `coding-standards`, `frontend-patterns`, `backend-patterns`, `tdd-workflow`, `verification-loop`, `security-review`.
+- **Session habits:** `strategic-compact`, `continuous-learning`, `eval-harness` (the two shell scripts are optional hooks; read them before wiring them up).
+- **Data and research:** `clickhouse-io`; `agent-reach` for read-only reading of social/video/job platforms (needs the Agent Reach CLI).
 
 These are task groupings, not guarantees of host compatibility. Some skills require CLIs, API keys, MCP tools, specific models, or host features supplied separately.
+
+## External collections (not vendored)
+
+- [SnailSploit/claude-red](https://github.com/SnailSploit/claude-red) (MIT) — 78 offensive-security skills for authorized red-team work, bug bounty and CTFs. Install from upstream: `git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red`. Linked, not copied, so it stays current and keeps its own license.
 
 ## Sources and portability
 
