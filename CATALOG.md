@@ -1,6 +1,6 @@
 # Skill catalog
 
-Snapshot: 2026-11-29. Each link opens the complete skill folder. The JSON catalog includes source locations, recorded upstream URLs, and SKILL.md hashes.
+Snapshot: 2026-12-05. Each link opens the complete skill folder. The JSON catalog includes source locations, recorded upstream URLs, and SKILL.md hashes.
 
 Host compatibility has not been runtime-tested. `platform-skills/` requires the corresponding Codex tools or plugin. Repository links mentioned in skill text are not automatically treated as package origins.
 

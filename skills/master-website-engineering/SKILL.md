@@ -71,20 +71,21 @@ Load a phase's skills when that phase starts. Only add extra skills when their t
 | --- | --- | --- |
 | Setup | `using-agent-skills` | `context-engineering`, `caveman`, `cavecrew`, `full-output-enforcement` |
 | Recon | `graphify` (large/unfamiliar repo) | `source-driven-development`, `redesign-existing-projects`, `find-animation-opportunities`, `improve-animations` |
-| Brief | this standard's interview | `interview-me`, `idea-refine` |
+| Brief | this standard's interview | `interview-me`, `idea-refine`, `superpowers:brainstorming` |
 | Spec & plan | `spec-driven-development`, `planning-and-task-breakdown` | `constraint-driven-development`, `doubt-driven-development`, `documentation-and-adrs` |
-| Direction (max two) | `cinescroll` + one of `high-end-visual-design`, `impeccable`, `design-taste-frontend`, `apple-design`, `minimalist-ui`, `industrial-brutalist-ui` | `stitch-design-taste` |
+| Direction (max two) | `cinescroll` + one of `high-end-visual-design`, `impeccable`, `design-taste-frontend`, `apple-design`, `minimalist-ui`, `industrial-brutalist-ui` | `stitch-design-taste`, `frontend-design`, `unslop` |
 | Assets | real assets | `imagegen-frontend-web`/`-mobile` → `image-to-code`, `brandkit`, `prototype` |
 | Build | `frontend-ui-engineering`, `incremental-implementation` | `test-driven-development`, `pick-ui-library`, `ask-sonner`, `api-and-interface-design`, `api-design-principles`, `ponytail` |
 | Motion | `emil-design-eng`, `animate` | `animation-vocabulary`, `apple-design`, `signature-web-effects` |
 | Debug | `debugging-and-error-recovery` | `graphify` path/explain |
-| Review | `code-review-and-quality` | `review-animations`, `ponytail-review`, `code-simplification`, `ponytail-audit`, `ponytail-debt` |
-| Security | `security-and-hardening`, `cybersecurity` | `xss-prevention`, `csrf-protection`, `security-review` |
-| QA | `playwright` | `browser-testing-with-devtools` |
+| Review | `code-review-and-quality` | `design:design-critique`, `codex:review`, `review-animations`, `ponytail-review`, `code-simplification`, `ponytail-audit`, `ponytail-debt` |
+| Security | `security-and-hardening`, `cybersecurity` | `claude-security` (scan), `xss-prevention`, `csrf-protection`, `security-review` |
+| QA | `playwright` | `browser-testing-with-devtools`, `design:accessibility-review` |
 | Performance | `web-performance-audit` | `performance-optimization` |
 | Ship | `git-workflow-and-versioning`, `shipping-and-launch` | `ci-cd-and-automation`, `observability-and-instrumentation`, `deprecation-and-migration` |
 
 Not a website: video → `remotion-best-practices`; iOS → `write-swift`; Expo → `animate-expo`.
+Plugins by phase: reference §2.5 (one lead workflow: `superpowers` or `agent-skills`).
 Name the skills you used in the report. If a skill is missing, say so; don't pretend it ran.
 
 ## Done means

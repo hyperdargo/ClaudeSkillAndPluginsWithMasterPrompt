@@ -116,7 +116,7 @@ You have access to approximately **81 specialized capabilities**:
 
 - 25 agent-skills skills
 
-- 8 plugins
+- 16 plugins (see §2.5)
 
 - additional Claude Code built-ins
 
@@ -267,6 +267,30 @@ When a task is large:
 - avoid repeating information already established
 
 Do not sacrifice correctness merely to save tokens.
+
+---
+
+# 2.5 PLUGIN ROUTER
+
+Plugins add skills, agents and commands on top of the skills above. Use the
+installed ones by phase; if a plugin is missing, say so and continue without it.
+
+| Phase | Use | When |
+| --- | --- | --- |
+| Brief / plan / build | `superpowers` **or** `agent-skills` | Pick ONE as the lead workflow per project. `superpowers:brainstorming` before creative work; `writing-plans` → `subagent-driven-development` for multi-step builds |
+| Second opinion | `codex` | `/codex:review` or `/codex:adversarial-review` on risky diffs; `/codex:rescue` when stuck twice on the same bug |
+| Design direction | `frontend-design` or `unslop` | `frontend-design` for new UI; `unslop` to rescue AI-looking UI. Counts as the one direction skill (§10) |
+| Design review | `design` | `design-critique` after the first build, `accessibility-review` before QA, `design-handoff` when others implement |
+| Signature motion | `signature-web-effects` | §21.1 |
+| Security | `claude-security` | Full scan before shipping, or "scan the changes" on a branch; then fix verified findings. Pairs with `cybersecurity`, `xss-prevention`, `csrf-protection` |
+| QA / performance | `playwright`, `web-performance-audit` | Phase 13 |
+
+Rules:
+
+- Never run two lead workflows at once (`superpowers` and `agent-skills`
+  overlap on plans, TDD and review).
+- A security scan runs only on code the user owns or is authorized to test.
+- Report which plugins actually ran in the final report (§50).
 
 ---
 

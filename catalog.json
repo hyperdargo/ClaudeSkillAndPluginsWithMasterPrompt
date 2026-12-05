@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-05",
   "note": "Local filesystem inventory, not a claim that every skill is active in a session. Upstream URLs are recorded installer metadata; referenced repositories are not verified origins.",
   "skills": [
     {
@@ -2107,7 +2107,7 @@
       "upstream": null,
       "upstream_skill_path": null,
       "referenced_repositories": [],
-      "sha256": "5be6ece69926bf468edb54c5e8737cc7d207e60719e4be4d32d6effd6bd76036",
+      "sha256": "3a70bea80ee1ccf64ee066583cfcf17f81eda71f28964f6524d247ead830eec6",
       "compatibility": "Not runtime-tested; inspect required tools and dependencies."
     },
     {

@@ -1,43 +1,66 @@
 # Plugins
 
-Nine plugins, each with its own install page in this folder. Eight upstream
-plugins are **not vendored here** — they ship their own code, dependencies and update
-cycle, so copying them in would freeze them at one version and strip their
-upstream licenses. Install them from their marketplaces instead.
+Sixteen plugins, each with its own install page in this folder. Fifteen come
+from upstream marketplaces and are **not vendored here**: they ship their own
+code, dependencies, licenses and update cycle, and some (like
+`claude-security`) are not licensed for redistribution. Install them from their
+marketplaces instead.
 
-The ninth, [`signature-web-effects`](signature-web-effects.md), is published from
-this repository's own marketplace (`.claude-plugin/marketplace.json`).
+The sixteenth, [`signature-web-effects`](signature-web-effects.md), is published
+from this repository's own marketplace (`.claude-plugin/marketplace.json`).
 
 ---
 
-## Install all nine (copy-paste)
+## Install (copy-paste)
 
-Run these inside Claude Code, one line at a time:
+Run these inside Claude Code, one line at a time. Add each marketplace once.
 
 ```
 /plugin marketplace add jarrodwatts/claude-hud
 /plugin marketplace add https://github.com/secondsky/claude-skills.git
 /plugin marketplace add https://github.com/addyosmani/agent-skills.git
+/plugin marketplace add anthropics/knowledge-work-plugins
+/plugin marketplace add anthropics/financial-services
+/plugin marketplace add openai/codex-plugin-cc
+/plugin marketplace add heydamir/unslop
 /plugin marketplace add hyperdargo/ClaudeSkillAndPluginsWithMasterPrompt
+```
 
-/plugin install claude-hud@claude-hud
+`claude-plugins-official` is built into Claude Code, so it needs no `add`.
+
+```
+# Workflow
+/plugin install superpowers@claude-plugins-official
+/plugin install agent-skills@addy-agent-skills
+/plugin install codex@openai-codex
+
+# Design and front end
+/plugin install frontend-design@claude-plugins-official
+/plugin install design@knowledge-work-plugins
+/plugin install unslop@heydamir
+/plugin install signature-web-effects@hyperdargo-skills
+
+# Security
+/plugin install claude-security@claude-plugins-official
 /plugin install cybersecurity@claude-skills
 /plugin install xss-prevention@claude-skills
 /plugin install csrf-protection@claude-skills
-/plugin install api-design-principles@claude-skills
+
+# QA, performance and APIs
 /plugin install playwright@claude-skills
 /plugin install web-performance-audit@claude-skills
-/plugin install agent-skills@addy-agent-skills
-/plugin install signature-web-effects@hyperdargo-skills
+/plugin install api-design-principles@claude-skills
+
+# Extras
+/plugin install claude-hud@claude-hud
+/plugin install equity-research@claude-for-financial-services
 ```
 
+Then restart Claude Code, or browse interactively with `/plugin`. In the Claude
+desktop app the Anthropic plugins can also be added from the plugin directory.
+
 If `agent-skills` fails with `Could not read from remote repository`, it's
-cloning over SSH. See [agent-skills.md](agent-skills.md#install) for the one-line fix.
-
-Then restart Claude Code. Or browse and install interactively with `/plugin`.
-
-A marketplace only needs adding once. After that, installing anything else from
-it is a single `/plugin install <name>@claude-skills`.
+cloning over SSH. See [agent-skills.md](agent-skills.md#install) for the fix.
 
 ---
 
@@ -45,24 +68,26 @@ it is a single `/plugin install <name>@claude-skills`.
 
 | Plugin | Install page | Version | License | What it does |
 | --- | --- | --- | --- | --- |
-| `claude-hud` | [claude-hud.md](claude-hud.md) | 0.8.0 | MIT | Statusline HUD — model, context, cost, git state |
+| `superpowers` | [superpowers.md](superpowers.md) | 7.0.2 | MIT | Brainstorm → plan → subagent TDD → review → finish branch |
+| `agent-skills` | [agent-skills.md](agent-skills.md) | 0.6.9 | MIT | 25 engineering-workflow skills, 9 commands, 4 reviewer agents |
+| `codex` | [codex.md](codex.md) | 1.0.6 | Apache-2.0 | OpenAI Codex reviews and rescue from inside Claude Code |
+| `frontend-design` | [frontend-design.md](frontend-design.md) | 1.1.1 | Apache-2.0 | Distinctive, production-grade UI direction |
+| `design` | [design.md](design.md) | 1.2.0 | Apache-2.0 | Critique, a11y audit, design systems, handoff, UX copy, research |
+| `unslop` | [unslop.md](unslop.md) | `620163e` | CC-BY-4.0 | Turns AI-looking UI into a designed interface |
+| `signature-web-effects` | [signature-web-effects.md](signature-web-effects.md) | 1.0.0 | — | Ten signature website effects + `/signature-web-effects:effect` |
+| `claude-security` | [claude-security.md](claude-security.md) | 0.13.1 | Proprietary | Agent-team vulnerability scans, verified findings, patch files |
 | `cybersecurity` | [cybersecurity.md](cybersecurity.md) | 3.9.0 | MIT | OWASP Top 10, pentest, STRIDE/ATT&CK, SAST — OSS tooling only |
 | `xss-prevention` | [xss-prevention.md](xss-prevention.md) | 3.9.0 | MIT | Sanitization, output encoding, Content Security Policy |
 | `csrf-protection` | [csrf-protection.md](csrf-protection.md) | 3.9.0 | MIT | Synchronizer tokens, double-submit cookies, SameSite |
-| `api-design-principles` | [api-design-principles.md](api-design-principles.md) | 3.9.0 | MIT | REST and GraphQL design standards |
 | `playwright` | [playwright.md](playwright.md) | 3.9.0 | MIT | Browser automation, E2E, responsive and visual checks |
 | `web-performance-audit` | [web-performance-audit.md](web-performance-audit.md) | 3.9.0 | MIT | Core Web Vitals, bottlenecks, optimization plans |
-| `agent-skills` | [agent-skills.md](agent-skills.md) | 0.6.9 | MIT | 25 engineering-workflow skills, 9 commands, 4 reviewer agents |
-| `signature-web-effects` | [signature-web-effects.md](signature-web-effects.md) | 1.0.0 | — | Ten signature website effects + `/signature-web-effects:effect` (added 2026-11-29) |
+| `api-design-principles` | [api-design-principles.md](api-design-principles.md) | 3.9.0 | MIT | REST and GraphQL design standards |
+| `claude-hud` | [claude-hud.md](claude-hud.md) | 0.8.0 | MIT | Statusline HUD — model, context, cost, git state |
+| `equity-research` | [equity-research.md](equity-research.md) | 0.1.2 | Apache-2.0 | Earnings, initiations, theses, catalysts and screens |
 
-Versions are what was installed when this bundle was captured (2026-09-16;
-`agent-skills` on 2026-09-17).
-Run `/plugin` to pull current releases.
-
-Sources: [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) ·
-[secondsky/claude-skills](https://github.com/secondsky/claude-skills) ·
-[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ·
-[this repo](signature-web-effects/)
+Versions are what was installed when each plugin was captured (original eight:
+2026-09-16/17; `codex` and `unslop`: November 2026; Anthropic directory plugins
+and `superpowers`: 2026-12-05). Run `/plugin` to pull current releases.
 
 ---
 
@@ -73,10 +98,7 @@ Sources: [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) ·
 | Install | Copy a folder into `~/.claude/skills/` | `/plugin install` |
 | Contains | `SKILL.md` + optional reference files | Skills, commands, hooks, agents, MCP servers, code |
 | Updates | You re-copy | `/plugin` |
-| Ships in this repo | Yes, all 51 | No — install from upstream |
-
-A plugin can contain skills. The six `claude-skills` plugins above are mostly
-skill wrappers; `claude-hud` is real code with a statusline command.
+| Ships in this repo | Yes, in [`skills/`](../skills/) | Install pages only (except `signature-web-effects`) |
 
 ---
 
@@ -88,26 +110,21 @@ skill wrappers; `claude-hud` is real code with a statusline command.
 ~/.claude/plugins/known_marketplaces.json
 ```
 
-To check what you have installed:
-
-```bash
-cat ~/.claude/plugins/installed_plugins.json
-```
+Plugins added from the Claude desktop app's directory are managed by the app
+and don't appear in `installed_plugins.json`.
 
 ---
 
-## Why these nine
+## How they map to the master prompt
 
-They are the QA half of [`MASTER-PROMPT.md`](../MASTER-PROMPT.md). The prompt
-refuses to call anything done without a security pass, browser QA and a
-*measured* performance audit — and `cybersecurity`, `xss-prevention`,
-`csrf-protection`, `playwright` and `web-performance-audit` are what actually
-perform those phases. Without them, Phases 10–13 of the prompt have no tooling
-behind them and Claude can only guess.
+[`MASTER-PROMPT.md`](../MASTER-PROMPT.md) refuses to call anything done without
+a security pass, browser QA and a *measured* performance audit. These plugins
+are what perform those phases; §2.5 of the prompt says which to use when.
 
-`agent-skills` covers the rest of the engineering: specs, plans, thin tested
-slices, debugging, review and the launch checklist. The prompt's skills router
-(§2) says which of its 25 skills applies at each phase.
-
-`signature-web-effects` backs the prompt's motion phase (§21.1): one
-signature interaction per site, built with fallbacks and verified.
+| Phase | Plugins |
+| --- | --- |
+| Brief, plan, build | `superpowers` **or** `agent-skills` as the lead workflow; `codex` for a second opinion |
+| Design direction | `frontend-design` or `unslop`; `design` for critique and handoff |
+| Motion | `signature-web-effects` (§21.1) |
+| Security (Phase 12) | `claude-security` for the scan, plus `cybersecurity`, `xss-prevention`, `csrf-protection` |
+| QA and performance (Phase 13) | `playwright`, `web-performance-audit`; `design` → `accessibility-review` |

@@ -6,13 +6,13 @@
 
 [![Skills](https://img.shields.io/badge/skills-333-6E56CF?style=for-the-badge)](CATALOG.md)
 [![Platform packages](https://img.shields.io/badge/codex_packages-18-0EA5E9?style=for-the-badge)](platform-skills/README.md)
-[![Plugins](https://img.shields.io/badge/plugins-9-F97316?style=for-the-badge)](plugins/README.md)
+[![Plugins](https://img.shields.io/badge/plugins-16-F97316?style=for-the-badge)](plugins/README.md)
 [![Effects](https://img.shields.io/badge/web_effects-10-EC4899?style=for-the-badge)](WEBSITE-EFFECTS.md)
 [![Master prompt](https://img.shields.io/badge/master_prompt-v3.1-22C55E?style=for-the-badge)](MASTER-PROMPT.md)
 
 [Catalog](CATALOG.md) · [Install](INSTALL.md) · [Master prompt](MASTER-PROMPT-USAGE.md) · [Web effects](WEBSITE-EFFECTS.md) · [Plugins](plugins/README.md) · [Credits](CREDITS.md)
 
-<sub>Snapshot: 29 November 2026 · counts are files in this repository, not what any one session has active</sub>
+<sub>Snapshot: 5 December 2026 · counts are files in this repository, not what any one session has active</sub>
 
 </div>
 
@@ -46,9 +46,9 @@ python scripts/install_skills.py --target ~/.claude/skills             # install
 | | Location | What you get |
 | :---: | --- | --- |
 | 🧠 | [`skills/`](skills/) | **333** skill folders with their scripts, references and assets |
-| 🧩 | [`plugins/`](plugins/) | **8** upstream plugin install guides + the in-repo **`signature-web-effects`** plugin |
+| 🧩 | [`plugins/`](plugins/) | **15** upstream plugin install guides + the in-repo **`signature-web-effects`** plugin |
 | ✨ | [`WEBSITE-EFFECTS.md`](WEBSITE-EFFECTS.md) | **10** signature website effects with reference sites and build recipes |
-| 📜 | [`MASTER-PROMPT.md`](MASTER-PROMPT.md) | The **v3.1** website & software engineering standard |
+| 📜 | [`MASTER-PROMPT.md`](MASTER-PROMPT.md) | The **v3.1** website & software engineering standard, with a plugin router (§2.5) |
 | 🛠️ | [`platform-skills/`](platform-skills/) | **18** Codex-only packages, kept out of the default installer |
 | 🗂️ | [`CATALOG.md`](CATALOG.md) · [`catalog.json`](catalog.json) | Clickable inventory, sources, upstream URLs and hashes |
 | 🏪 | [`.claude-plugin/`](.claude-plugin/) | Marketplace manifest for this repository |
@@ -130,6 +130,19 @@ More in [MASTER-PROMPT-USAGE.md](MASTER-PROMPT-USAGE.md).
 
 | Plugin | What it does |
 | --- | --- |
+| [`signature-web-effects`](plugins/signature-web-effects.md) | Ten website effects + `/signature-web-effects:effect` (ships in this repo) |
+| [`superpowers`](plugins/superpowers.md) · [`agent-skills`](plugins/agent-skills.md) | Lead engineering workflow: brainstorm, plan, test-first build, review (pick one) |
+| [`codex`](plugins/codex.md) | Second-opinion reviews and rescue via OpenAI Codex |
+| [`frontend-design`](plugins/frontend-design.md) · [`unslop`](plugins/unslop.md) · [`design`](plugins/design.md) | Design direction, de-slopping, critique, a11y audits and handoff |
+| [`claude-security`](plugins/claude-security.md) | Agent-team vulnerability scans with verified findings and patch files |
+| [`cybersecurity`](plugins/cybersecurity.md) · [`xss-prevention`](plugins/xss-prevention.md) · [`csrf-protection`](plugins/csrf-protection.md) | Security passes |
+| [`playwright`](plugins/playwright.md) · [`web-performance-audit`](plugins/web-performance-audit.md) | Browser QA and measured performance |
+| [`api-design-principles`](plugins/api-design-principles.md) | REST and GraphQL standards |
+| [`claude-hud`](plugins/claude-hud.md) · [`equity-research`](plugins/equity-research.md) | Statusline HUD · financial research workflows |
+
+Copy-paste install commands for all sixteen, and which phase each one serves: [plugins/README.md](plugins/README.md).
+
+--- | --- |
 | [`signature-web-effects`](plugins/signature-web-effects.md) | Ten website effects + `/signature-web-effects:effect` (ships in this repo) |
 | [`agent-skills`](plugins/agent-skills.md) | 25 engineering-workflow skills, commands and reviewer agents |
 | [`cybersecurity`](plugins/cybersecurity.md) · [`xss-prevention`](plugins/xss-prevention.md) · [`csrf-protection`](plugins/csrf-protection.md) | Security passes |
