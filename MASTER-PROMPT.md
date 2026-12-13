@@ -1135,7 +1135,7 @@ For video:
 # 21.1 SIGNATURE EFFECTS LIBRARY
 
 When a page needs a signature interaction and fade-up-on-scroll is not enough,
-choose from the ten effects in `WEBSITE-EFFECTS.md`, implemented through the
+choose from the twenty effects in `WEBSITE-EFFECTS.md`, implemented through the
 `signature-web-effects` skill (or the `signature-web-effects` plugin and its
 `/signature-web-effects:effect` command).
 
@@ -1151,6 +1151,7 @@ choose from the ten effects in `WEBSITE-EFFECTS.md`, implemented through the
 | 08 | Clip-path reveal | images that carry the story (cheapest premium) | Low |
 | 09 | Cylinder carousel | 8–24 equal items: work, team, range | Low |
 | 10 | Agentic build | a product that genuinely coordinates agents or automation | Med |
+| 11–20 | Dot matrix reveal · liquid distortion · particle morph · record wall · rift transition · floral scramble · grid collage · bookflip · warped grid · walkthrough zoom | see the skill's table for fit and cost | Low–High |
 
 Rules:
 

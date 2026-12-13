@@ -91,22 +91,22 @@ everywhere instead of one big gimmick.
 
 ## 🎨 Ten more designs worth stealing (the idea, not the code)
 
-| # | Design | What it looks like | Build it with | Cost |
-| :-: | --- | --- | --- | :-: |
-| 11 | **Dot matrix reveal** | An image or headline appears as a grid of dots that grow from nothing into a halftone, then resolve to the real image | Canvas: sample image brightness per cell, draw circles with radius = brightness × progress; crossfade to `<img>` at the end | 🟢 |
-| 12 | **Liquid distortion** | Images ripple and warp like water on hover or scroll | SVG `feTurbulence` + `feDisplacementMap` (animate `scale`), or a WebGL displacement-map shader | 🟡 |
-| 13 | **Particle morph** | Thousands of points flow from one shape into another | GPU points with `from`/`to` attributes, scrubbed by scroll (same engine as effect 04) | 🔴 |
-| 14 | **Record wall** | A wall of album/record covers; hovering one slides it out and tilts it, the wall can be dragged | CSS grid + `transform: translateZ() rotateY()` on hover; drag-to-pan with inertia (like effect 09) | 🟢 |
-| 15 | **Rift transition** | Page change tears the screen along a jagged seam, the halves slide apart to show the next page | Two copies of the old page clipped with matching jagged `polygon()`s; translate apart, View Transitions for the swap | 🟡 |
-| 16 | **Floral scramble** | Text resolves from cycling flower glyphs (✿ ❀ ✾ ❁) into real letters, left to right | JS scramble: per character, cycle random glyphs for n frames, then lock; keep real text in `aria-label` | 🟢 |
-| 17 | **Grid collage** | A tidy grid of images reshuffles into an editorial collage (and back) on scroll or click | FLIP: measure grid positions, switch layout class, animate the deltas with `transform` | 🟢 |
-| 18 | **Bookflip** | Pages turn like a real book, with a curl shadow | CSS 3D `rotateY` around the spine with `perspective` + gradient shadow, or a page-flip library for drag-curl | 🟡 |
-| 19 | **Warped grid** | Background grid lines bend around the cursor like a gravity well | Canvas lines; displace each vertex by `falloff(distance to cursor)`, ease back when idle | 🟢 |
-| 20 | **Walkthrough zoom** | Scrolling zooms into a detail of the image, which becomes the next scene, and so on | Pinned section; scale + translate toward a focal point with scroll, crossfade to the next layer at the end (infinite-zoom) | 🟡 |
+| # | Design | What it looks like | Build it with | Cost | Recipe |
+| :-: | --- | --- | --- | :-: | :-: |
+| 11 | **Dot matrix reveal** | An image or headline appears as a grid of dots that grow from nothing into a halftone, then resolve to the real image | Canvas: sample image brightness per cell, draw circles with radius = brightness × progress; crossfade to `<img>` at the end | 🟢 | [11](skills/signature-web-effects/references/11-dot-matrix-reveal.md) |
+| 12 | **Liquid distortion** | Images ripple and warp like water on hover or scroll | SVG `feTurbulence` + `feDisplacementMap` (animate `scale`), or a WebGL displacement-map shader | 🟡 | [12](skills/signature-web-effects/references/12-liquid-distortion.md) |
+| 13 | **Particle morph** | Thousands of points flow from one shape into another | GPU points with `from`/`to` attributes, scrubbed by scroll (same engine as effect 04) | 🔴 | [13](skills/signature-web-effects/references/13-particle-morph.md) |
+| 14 | **Record wall** | A wall of album/record covers; hovering one slides it out and tilts it, the wall can be dragged | CSS grid + `transform: translateZ() rotateY()` on hover; drag-to-pan with inertia (like effect 09) | 🟢 | [14](skills/signature-web-effects/references/14-record-wall.md) |
+| 15 | **Rift transition** | Page change tears the screen along a jagged seam, the halves slide apart to show the next page | Two copies of the old page clipped with matching jagged `polygon()`s; translate apart, View Transitions for the swap | 🟡 | [15](skills/signature-web-effects/references/15-rift-transition.md) |
+| 16 | **Floral scramble** | Text resolves from cycling flower glyphs (✿ ❀ ✾ ❁) into real letters, left to right | JS scramble: per character, cycle random glyphs for n frames, then lock; keep real text in `aria-label` | 🟢 | [16](skills/signature-web-effects/references/16-floral-scramble.md) |
+| 17 | **Grid collage** | A tidy grid of images reshuffles into an editorial collage (and back) on scroll or click | FLIP: measure grid positions, switch layout class, animate the deltas with `transform` | 🟢 | [17](skills/signature-web-effects/references/17-grid-collage.md) |
+| 18 | **Bookflip** | Pages turn like a real book, with a curl shadow | CSS 3D `rotateY` around the spine with `perspective` + gradient shadow, or a page-flip library for drag-curl | 🟡 | [18](skills/signature-web-effects/references/18-bookflip.md) |
+| 19 | **Warped grid** | Background grid lines bend around the cursor like a gravity well | Canvas lines; displace each vertex by `falloff(distance to cursor)`, ease back when idle | 🟢 | [19](skills/signature-web-effects/references/19-warped-grid.md) |
+| 20 | **Walkthrough zoom** | Scrolling zooms into a detail of the image, which becomes the next scene, and so on | Pinned section; scale + translate toward a focal point with scroll, crossfade to the next layer at the end (infinite-zoom) | 🟡 | [20](skills/signature-web-effects/references/20-walkthrough-zoom.md) |
 
 <sub>🟢 CSS / Canvas · 🟡 SVG filters, 3D CSS or light WebGL · 🔴 heavy WebGL</sub>
 
-Same rules as the first ten: one signature per page, static fallback first,
+Each has a full recipe (starter code, fallbacks, pitfalls, verification) like 01–10. Same rules as the first ten: one signature per page, static fallback first,
 `prefers-reduced-motion` gets a still, scroll effects are scrubbers. Effect 16
 must not hide the real text from screen readers.
 

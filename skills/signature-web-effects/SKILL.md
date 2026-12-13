@@ -1,11 +1,11 @@
 ---
 name: signature-web-effects
-description: Build one of ten hand-crafted website effects that don't read as AI slop - liquid cursor reveal, 3D page flythrough, object click momentum, particle disintegration, genie scroll, 3D product flip, hyperspace tunnel, clip-path reveal, cylinder carousel and agentic build. Use when a site needs a signature interaction or "wow" moment, when the user names one of these effects or links a site that uses one, or when a cinematic/premium page needs a mechanism other than fade-up-on-scroll. Pairs with cinescroll and master-website-engineering.
+description: Build one of twenty hand-crafted website effects that don't read as AI slop - liquid cursor reveal, 3D page flythrough, object click momentum, particle disintegration, genie scroll, 3D product flip, hyperspace tunnel, clip-path reveal, cylinder carousel, agentic build, dot matrix reveal, liquid distortion, particle morph, record wall, rift transition, floral scramble, grid collage, bookflip, warped grid and walkthrough zoom. Use when a site needs a signature interaction or "wow" moment, when the user names one of these effects or links a site that uses one, or when a cinematic/premium page needs a mechanism other than fade-up-on-scroll. Pairs with cinescroll and master-website-engineering.
 ---
 
 # Signature Web Effects
 
-Ten effects seen on award-level sites, written up as **techniques you rebuild
+Twenty effects seen on award-level sites, written up as **techniques you rebuild
 yourself**. Each reference file explains the mechanism, a minimal original
 implementation, mobile and reduced-motion fallbacks, performance budget,
 pitfalls and how to verify it. Study the reference sites for feel; never copy
@@ -45,8 +45,18 @@ their code, assets, shaders, copy or branding.
 | 08 | Clip-path reveal | [08-clip-path-reveal.md](references/08-clip-path-reveal.md) | scroll / hover | Agency case studies, editorial images | CSS `clip-path` + GSAP/scroll timeline | Low |
 | 09 | Cylinder carousel | [09-cylinder-carousel.md](references/09-cylinder-carousel.md) | drag / scroll | Work index, team, product range | CSS 3D transforms | Low |
 | 10 | Agentic build | [10-agentic-build.md](references/10-agentic-build.md) | load / button | AI products, dev tools, portfolios | DOM + Canvas, scripted timeline | Med |
+| 11 | Dot matrix reveal | [11-dot-matrix-reveal.md](references/11-dot-matrix-reveal.md) | load / scroll | Hero image or wordmark with a strong silhouette | Canvas 2D | Low |
+| 12 | Liquid distortion | [12-liquid-distortion.md](references/12-liquid-distortion.md) | hover / scroll | Image-led, "fluid" brands | SVG filter or WebGL | Med |
+| 13 | Particle morph | [13-particle-morph.md](references/13-particle-morph.md) | scroll | A story told in 3–5 forms | three.js GPU points | High |
+| 14 | Record wall | [14-record-wall.md](references/14-record-wall.md) | hover / drag | Many square covers: music, books, archives | CSS 3D + drag inertia | Low |
+| 15 | Rift transition | [15-rift-transition.md](references/15-rift-transition.md) | navigation | Bold route changes, intro → home | View Transitions + clip-path | Med |
+| 16 | Floral scramble | [16-floral-scramble.md](references/16-floral-scramble.md) | enter | Soft, playful headlines | DOM + JS | Low |
+| 17 | Grid collage | [17-grid-collage.md](references/17-grid-collage.md) | toggle / scroll | Lookbooks, portfolios, recaps | FLIP / View Transitions | Low |
+| 18 | Bookflip | [18-bookflip.md](references/18-bookflip.md) | click / keys / drag | Catalogues, menus, magazines | CSS 3D (or page-flip lib) | Med |
+| 19 | Warped grid | [19-warped-grid.md](references/19-warped-grid.md) | pointer move | Technical hero backgrounds | Canvas 2D | Low |
+| 20 | Walkthrough zoom | [20-walkthrough-zoom.md](references/20-walkthrough-zoom.md) | scroll | Overview → detail stories | Pinned layers + scale | Med |
 
-Cheapest path to "premium": 08 or 09. They need no WebGL and degrade cleanly.
+Cheapest path to "premium": 08, 09, 16, 17 or 19. They need no WebGL and degrade cleanly.
 
 ## Workflow
 
@@ -57,7 +67,7 @@ CONTENT -> pick effect (one sentence: why it moves) -> STATIC FALLBACK first
   -> PERF (4x CPU, off-screen pause) -> report what was and wasn't verified
 ```
 
-Load the one reference you need, not all ten.
+Load the one reference you need, not all twenty.
 
 ## Supporting skills
 

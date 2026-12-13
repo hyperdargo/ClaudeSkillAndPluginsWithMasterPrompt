@@ -59,7 +59,7 @@ python scripts/install_skills.py --target ~/.claude/skills             # install
 
 ## ✨ New: Website effects that don't feel like AI slop
 
-Ten effects from award-level sites, each written up as a technique you rebuild
+Twenty effects, each written up as a technique you rebuild
 yourself, with starter code, touch and reduced-motion fallbacks, performance
 budgets and a verification checklist.
 
@@ -133,7 +133,7 @@ More in [MASTER-PROMPT-USAGE.md](MASTER-PROMPT-USAGE.md).
 
 | Plugin | What it does |
 | --- | --- |
-| [`signature-web-effects`](plugins/signature-web-effects.md) | Ten website effects + `/signature-web-effects:effect` (ships in this repo) |
+| [`signature-web-effects`](plugins/signature-web-effects.md) | Twenty website effects + `/signature-web-effects:effect` (ships in this repo) |
 | [`superpowers`](plugins/superpowers.md) · [`agent-skills`](plugins/agent-skills.md) | Lead engineering workflow: brainstorm, plan, test-first build, review (pick one) |
 | [`codex`](plugins/codex.md) | Second-opinion reviews and rescue via OpenAI Codex |
 | [`frontend-design`](plugins/frontend-design.md) · [`unslop`](plugins/unslop.md) · [`design`](plugins/design.md) | Design direction, de-slopping, critique, a11y audits and handoff |
@@ -146,7 +146,7 @@ More in [MASTER-PROMPT-USAGE.md](MASTER-PROMPT-USAGE.md).
 Copy-paste install commands for all sixteen, and which phase each one serves: [plugins/README.md](plugins/README.md).
 
 --- | --- |
-| [`signature-web-effects`](plugins/signature-web-effects.md) | Ten website effects + `/signature-web-effects:effect` (ships in this repo) |
+| [`signature-web-effects`](plugins/signature-web-effects.md) | Twenty website effects + `/signature-web-effects:effect` (ships in this repo) |
 | [`agent-skills`](plugins/agent-skills.md) | 25 engineering-workflow skills, commands and reviewer agents |
 | [`cybersecurity`](plugins/cybersecurity.md) · [`xss-prevention`](plugins/xss-prevention.md) · [`csrf-protection`](plugins/csrf-protection.md) | Security passes |
 | [`playwright`](plugins/playwright.md) · [`web-performance-audit`](plugins/web-performance-audit.md) | Browser QA and measured performance |

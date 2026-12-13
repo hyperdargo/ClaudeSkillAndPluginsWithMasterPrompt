@@ -74,7 +74,7 @@ cloning over SSH. See [agent-skills.md](agent-skills.md#install) for the fix.
 | `frontend-design` | [frontend-design.md](frontend-design.md) | 1.1.1 | Apache-2.0 | Distinctive, production-grade UI direction |
 | `design` | [design.md](design.md) | 1.2.0 | Apache-2.0 | Critique, a11y audit, design systems, handoff, UX copy, research |
 | `unslop` | [unslop.md](unslop.md) | `620163e` | CC-BY-4.0 | Turns AI-looking UI into a designed interface |
-| `signature-web-effects` | [signature-web-effects.md](signature-web-effects.md) | 1.0.0 | — | Ten signature website effects + `/signature-web-effects:effect` |
+| `signature-web-effects` | [signature-web-effects.md](signature-web-effects.md) | 1.1.0 | — | Twenty signature website effects + `/signature-web-effects:effect` |
 | `claude-security` | [claude-security.md](claude-security.md) | 0.13.1 | Proprietary | Agent-team vulnerability scans, verified findings, patch files |
 | `cybersecurity` | [cybersecurity.md](cybersecurity.md) | 3.9.0 | MIT | OWASP Top 10, pentest, STRIDE/ATT&CK, SAST — OSS tooling only |
 | `xss-prevention` | [xss-prevention.md](xss-prevention.md) | 3.9.0 | MIT | Sanitization, output encoding, Content Security Policy |

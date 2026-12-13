@@ -1,5 +1,5 @@
 ---
-description: Build one signature website effect (liquid-cursor, flythrough, momentum, particles, genie, product-flip, tunnel, clip-reveal, cylinder, agentic-build)
+description: Build one signature website effect (liquid-cursor, flythrough, momentum, particles, genie, product-flip, tunnel, clip-reveal, cylinder, agentic-build, dot-matrix, liquid-distortion, particle-morph, record-wall, rift, floral-scramble, grid-collage, bookflip, warped-grid, walkthrough-zoom)
 argument-hint: <effect> [target file or section]
 ---
 

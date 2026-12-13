@@ -1,13 +1,13 @@
 # signature-web-effects
 
-Ten signature website effects as one skill plus a slash command: liquid cursor
-reveal, 3D page flythrough, object click momentum, particle disintegration,
-genie scroll, 3D product flip, hyperspace tunnel, clip-path reveal, cylinder
-carousel and agentic build.
+Twenty signature website effects as one skill plus a slash command: the
+original ten (liquid cursor reveal to agentic build) plus dot matrix reveal,
+liquid distortion, particle morph, record wall, rift transition, floral
+scramble, grid collage, bookflip, warped grid and walkthrough zoom.
 
 - **Marketplace:** `hyperdargo-skills` (this repository)
 - **Source:** [plugins/signature-web-effects/](signature-web-effects/)
-- **Version:** 1.0.0
+- **Version:** 1.1.0
 - **Overview of the effects:** [WEBSITE-EFFECTS.md](../WEBSITE-EFFECTS.md)
 
 ## Install
