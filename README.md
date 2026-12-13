@@ -7,7 +7,7 @@
 [![Skills](https://img.shields.io/badge/skills-333-6E56CF?style=for-the-badge)](CATALOG.md)
 [![Platform packages](https://img.shields.io/badge/codex_packages-18-0EA5E9?style=for-the-badge)](platform-skills/README.md)
 [![Plugins](https://img.shields.io/badge/plugins-16-F97316?style=for-the-badge)](plugins/README.md)
-[![Effects](https://img.shields.io/badge/web_effects-10-EC4899?style=for-the-badge)](WEBSITE-EFFECTS.md)
+[![Effects](https://img.shields.io/badge/web_effects-20-EC4899?style=for-the-badge)](WEBSITE-EFFECTS.md)
 [![Master prompt](https://img.shields.io/badge/master_prompt-v3.1-22C55E?style=for-the-badge)](MASTER-PROMPT.md)
 
 [Catalog](CATALOG.md) · [Install](INSTALL.md) · [Master prompt](MASTER-PROMPT-USAGE.md) · [Web effects](WEBSITE-EFFECTS.md) · [Plugins](plugins/README.md) · [Credits](CREDITS.md)
@@ -47,7 +47,7 @@ python scripts/install_skills.py --target ~/.claude/skills             # install
 | :---: | --- | --- |
 | 🧠 | [`skills/`](skills/) | **333** skill folders with their scripts, references and assets |
 | 🧩 | [`plugins/`](plugins/) | **15** upstream plugin install guides + the in-repo **`signature-web-effects`** plugin |
-| ✨ | [`WEBSITE-EFFECTS.md`](WEBSITE-EFFECTS.md) | **10** signature website effects with reference sites and build recipes |
+| ✨ | [`WEBSITE-EFFECTS.md`](WEBSITE-EFFECTS.md) | **20** website effects, interaction rules, a polish checklist and an India launch checklist |
 | 📜 | [`MASTER-PROMPT.md`](MASTER-PROMPT.md) | The **v3.1** website & software engineering standard, with a plugin router (§2.5) |
 | 🛠️ | [`platform-skills/`](platform-skills/) | **18** Codex-only packages, kept out of the default installer |
 | 🗂️ | [`CATALOG.md`](CATALOG.md) · [`catalog.json`](catalog.json) | Clickable inventory, sources, upstream URLs and hashes |
@@ -81,7 +81,10 @@ budgets and a verification checklist.
 Use the [`signature-web-effects`](skills/signature-web-effects/) skill, or run
 `/signature-web-effects:effect <name>` once the plugin is installed. The master
 prompt's **§21.1 Signature Effects Library** tells the assistant when to reach for them.
-Full list and credits: [WEBSITE-EFFECTS.md](WEBSITE-EFFECTS.md).
+Full list and credits: [WEBSITE-EFFECTS.md](WEBSITE-EFFECTS.md), which also has ten more designs
+(dot matrix reveal, liquid distortion, Rift transition, bookflip, walkthrough zoom…),
+micro-interaction patterns, Fitts/Hick/Doherty, a pre-launch polish checklist and an
+India legal launch checklist (DPDP, dark patterns, grievance officer).
 
 ---
 

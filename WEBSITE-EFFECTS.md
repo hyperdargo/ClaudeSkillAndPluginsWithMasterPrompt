@@ -8,6 +8,11 @@ reduced-motion fallbacks, performance budget, pitfalls, verification) in the
 [`signature-web-effects`](skills/signature-web-effects/) skill. The master prompt
 (§21.1) tells the assistant when to use them.
 
+Further down: [micro-interactions and UX laws](#️-micro-interactions-that-feel-right),
+[ten more designs](#-ten-more-designs-worth-stealing-the-idea-not-the-code),
+a [polish checklist](#-polish-checklist-before-you-call-it-done) and a
+[launch checklist for websites in India](#-launch-checklist-for-websites-in-india).
+
 | # | Effect | Reference site | Studio | Recipe |
 | --- | --- | --- | --- | --- |
 | 01 | Liquid cursor reveal | [landonorris.com](https://landonorris.com/) | OFF+BRAND | [01](skills/signature-web-effects/references/01-liquid-cursor-reveal.md) |
@@ -57,6 +62,129 @@ the bottom-left corner. On joshpuckett.me, scroll to the very bottom.
   coordinates work.
 
 One signature effect per page. The rest of the page stays calm.
+
+---
+
+## 🎛️ Micro-interactions that feel right
+
+Small motions that confirm, connect and guide. Each one is cheap; use them
+everywhere instead of one big gimmick.
+
+| Pattern | What it is | How to build it |
+| --- | --- | --- |
+| **Pulse to confirm** | A short ring or scale pulse when an action succeeds (saved, copied, added) | `scale 1 → 1.06 → 1` over ~300 ms, or a ring that grows and fades. Once, never looping |
+| **Expand the same element** | The thing you clicked grows into the panel it opens, instead of a new box appearing elsewhere | Shared-element transition: View Transitions API (`view-transition-name`) or FLIP. Card → modal, button → menu, thumbnail → full image |
+| **Crossfade icons with blur** | Swapping icons (play ↔ pause, copy ↔ check) blends through a soft blur | Stack both icons; animate `opacity`, `filter: blur(0 → 4px)` and `scale(.9)` in ~150–200 ms |
+| **Rubber band past the edge** | Dragging past the end of a list, carousel or sheet resists, then springs back | Overshoot = `distance * 0.35` (or `x / (1 + x/limit)`); spring back on release. Never a hard stop |
+| **Reveal with masks** | Content opens through a growing shape instead of fading | `clip-path` or `mask-image` on a wrapper (see effect 08) |
+| **Stage the focus** | Guide the eye one thing at a time: dim the rest, bring the next item in | Dim background to ~40%, stagger children 40–80 ms, animate the key item last |
+
+### Laws to design by
+
+| Law | Rule | On a website |
+| --- | --- | --- |
+| **Fitts's law** | Time to hit a target grows with distance and shrinks with size | Primary buttons big (≥ 44×44 px) and near where the eye/thumb already is; put menus at screen edges |
+| **Hick's law** | Decision time grows with the number of choices | One primary action per screen; ≤ 7 nav items; progressive disclosure for the rest |
+| **Doherty threshold** | People stay engaged when the system answers in under ~400 ms | Optimistic UI, skeletons over spinners, instant press feedback (≤ 100 ms), prefetch on hover |
+
+---
+
+## 🎨 Ten more designs worth stealing (the idea, not the code)
+
+| # | Design | What it looks like | Build it with | Cost |
+| :-: | --- | --- | --- | :-: |
+| 11 | **Dot matrix reveal** | An image or headline appears as a grid of dots that grow from nothing into a halftone, then resolve to the real image | Canvas: sample image brightness per cell, draw circles with radius = brightness × progress; crossfade to `<img>` at the end | 🟢 |
+| 12 | **Liquid distortion** | Images ripple and warp like water on hover or scroll | SVG `feTurbulence` + `feDisplacementMap` (animate `scale`), or a WebGL displacement-map shader | 🟡 |
+| 13 | **Particle morph** | Thousands of points flow from one shape into another | GPU points with `from`/`to` attributes, scrubbed by scroll (same engine as effect 04) | 🔴 |
+| 14 | **Record wall** | A wall of album/record covers; hovering one slides it out and tilts it, the wall can be dragged | CSS grid + `transform: translateZ() rotateY()` on hover; drag-to-pan with inertia (like effect 09) | 🟢 |
+| 15 | **Rift transition** | Page change tears the screen along a jagged seam, the halves slide apart to show the next page | Two copies of the old page clipped with matching jagged `polygon()`s; translate apart, View Transitions for the swap | 🟡 |
+| 16 | **Floral scramble** | Text resolves from cycling flower glyphs (✿ ❀ ✾ ❁) into real letters, left to right | JS scramble: per character, cycle random glyphs for n frames, then lock; keep real text in `aria-label` | 🟢 |
+| 17 | **Grid collage** | A tidy grid of images reshuffles into an editorial collage (and back) on scroll or click | FLIP: measure grid positions, switch layout class, animate the deltas with `transform` | 🟢 |
+| 18 | **Bookflip** | Pages turn like a real book, with a curl shadow | CSS 3D `rotateY` around the spine with `perspective` + gradient shadow, or a page-flip library for drag-curl | 🟡 |
+| 19 | **Warped grid** | Background grid lines bend around the cursor like a gravity well | Canvas lines; displace each vertex by `falloff(distance to cursor)`, ease back when idle | 🟢 |
+| 20 | **Walkthrough zoom** | Scrolling zooms into a detail of the image, which becomes the next scene, and so on | Pinned section; scale + translate toward a focal point with scroll, crossfade to the next layer at the end (infinite-zoom) | 🟡 |
+
+<sub>🟢 CSS / Canvas · 🟡 SVG filters, 3D CSS or light WebGL · 🔴 heavy WebGL</sub>
+
+Same rules as the first ten: one signature per page, static fallback first,
+`prefers-reduced-motion` gets a still, scroll effects are scrubbers. Effect 16
+must not hide the real text from screen readers.
+
+---
+
+## ✅ Polish checklist (before you call it done)
+
+**Design system**
+
+- [ ] **Use my design system** — only tokens for colour, type, spacing, radius; no one-off hex values.
+- [ ] **Fewer alignment lines** — count the distinct left edges on a screen and remove the extras.
+- [ ] **All shades the same hue** — greys, borders and backgrounds are tinted toward the brand hue, not pure neutral.
+- [ ] **Tint shadows on colour** — a shadow on a coloured surface uses a darker version of that colour, not black.
+- [ ] **Eased gradients** — add intermediate stops (eased curve) so gradients don't band or show a hard middle.
+
+**Type**
+
+- [ ] **No thin small text** — under ~14 px, weight 400 or more and AA contrast.
+- [ ] **Hang the quote marks** — opening quotes sit outside the text edge (`hanging-punctuation: first` or a negative indent).
+- [ ] **Slashed zeros in code** — `font-variant-numeric: slashed-zero` on code, IDs and keys.
+- [ ] **Highlights stick out** — text highlights extend slightly past the words (`padding` + `box-decoration-break: clone`).
+- [ ] **Buttons on one line** — `white-space: nowrap`; shorten the label rather than wrapping it.
+- [ ] **Urgency in words** — say why it's urgent in copy; no flashing red, fake timers or shaking.
+
+**Layout and motion**
+
+- [ ] **Full screens in `svh`** — `min-height: 100svh`, so mobile browser bars don't crop the hero.
+- [ ] **Nothing scrolls sideways** — no horizontal scroll at 320–390 px; check with `document.documentElement.scrollWidth`.
+- [ ] **24 fps or more** — no animation drops below 24 fps on a mid phone (test at 4× CPU throttle).
+- [ ] **Fade overlaps as a group** — fade the parent, not overlapping children, so overlaps don't flash darker.
+- [ ] **Keep the focus ring** — never `outline: none` without a visible `:focus-visible` replacement.
+
+**Sharing**
+
+- [ ] **Meta tags + preview image** — title, description, canonical, `og:*` and `twitter:*`, and a 1200×630 preview image on every page.
+
+---
+
+## 🇮🇳 Launch checklist for websites in India
+
+> [!IMPORTANT]
+> A checklist, not legal advice. Laws and rules change; have a lawyer review
+> anything that collects payments or personal data. Main references: the
+> Digital Personal Data Protection Act 2023 (DPDP) and its Rules, the Consumer
+> Protection (E-Commerce) Rules 2020, the CCPA Guidelines on Dark Patterns 2023,
+> the IT Act 2000 / IT Rules 2021, the ASCI advertising code and the Copyright
+> Act 1957.
+
+**Pages every site needs**
+
+- [ ] **About, Contact and Pricing pages** — real business details, real prices.
+- [ ] **Privacy Policy page** — what you collect, why, how long you keep it, who you share it with, how to withdraw consent.
+- [ ] **Terms & Conditions page**.
+- [ ] **Refund & Cancellation page** — required for anything sold online.
+- [ ] **Business name and address in the footer** — e-commerce sellers must show legal name, address and contact.
+- [ ] **Grievance officer details** — name, contact and response timeline (e-commerce and intermediaries).
+
+**Personal data (DPDP)**
+
+- [ ] **Collect only important data** — every field has a stated purpose; drop the rest.
+- [ ] **Consent checkbox on every form** — unticked by default, specific to the purpose, linked to the privacy policy.
+- [ ] **Cookie consent** — no non-essential cookies or trackers before the visitor agrees; easy to say no.
+- [ ] **Check analytics and third-party embeds** — Google Analytics, Meta Pixel, chat widgets, YouTube and maps embeds all collect data; list them in the policy and load them after consent.
+
+**Honest selling (no dark patterns)**
+
+- [ ] **No fake countdown timers** or false "only 2 left" scarcity.
+- [ ] **No hidden charges** — the price shown is the price paid; taxes and fees visible before checkout.
+- [ ] **No "India's No. 1" claims** unless you can prove them with current, independent data.
+- [ ] **Remove fake reviews** — only genuine, verifiable reviews; disclose paid or incentivised ones.
+
+**Content**
+
+- [ ] **Check image copyrights** — own it, license it, or use a clearly free source; keep the proof.
+- [ ] **Alt text on every image** — meaningful text, or `alt=""` for pure decoration.
+- [ ] **Check Indian laws and flag risks** — before launch, list anything uncertain (payments, health or finance claims, children's data, user uploads) for review.
+
+---
 
 ## Use
 
