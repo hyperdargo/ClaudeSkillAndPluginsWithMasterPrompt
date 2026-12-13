@@ -11,7 +11,7 @@ reduced-motion fallbacks, performance budget, pitfalls, verification) in the
 Further down: [micro-interactions and UX laws](#️-micro-interactions-that-feel-right),
 [ten more designs](#-ten-more-designs-worth-stealing-the-idea-not-the-code),
 a [polish checklist](#-polish-checklist-before-you-call-it-done) and a
-[launch checklist for websites in India](#-launch-checklist-for-websites-in-india).
+launch checklists for websites in [India](#-launch-checklist-for-websites-in-india) and [Nepal](#-launch-checklist-for-websites-in-nepal).
 
 | # | Effect | Reference site | Studio | Recipe |
 | --- | --- | --- | --- | --- |
@@ -183,6 +183,63 @@ must not hide the real text from screen readers.
 - [ ] **Check image copyrights** — own it, license it, or use a clearly free source; keep the proof.
 - [ ] **Alt text on every image** — meaningful text, or `alt=""` for pure decoration.
 - [ ] **Check Indian laws and flag risks** — before launch, list anything uncertain (payments, health or finance claims, children's data, user uploads) for review.
+
+---
+
+## 🇳🇵 Launch checklist for websites in Nepal
+
+> [!IMPORTANT]
+> A checklist, not legal advice. Laws and rules change; have a Nepali lawyer
+> review anything that collects payments or personal data. Main references: the
+> Individual Privacy Act 2075 (2018) and Privacy Regulation 2077 (2020), the
+> Consumer Protection Act 2075 (2018), the Electronic Transactions Act 2063
+> (2008), the Advertisement (Regulation) Act 2076 (2019), the Copyright Act 2059
+> (2002), and Nepal Rastra Bank's payment rules. Nepal's e-commerce legislation
+> is newer: check whether it is in force and what registration it requires.
+
+**Pages every site needs**
+
+- [ ] **About, Contact and Pricing pages** — real business details, prices in NPR.
+- [ ] **Privacy Policy page** — what personal information you collect, why, how long you keep it, who sees it, how to ask for it to be corrected or deleted.
+- [ ] **Terms & Conditions page**.
+- [ ] **Return, Refund & Exchange page** — including warranty or guarantee terms in writing.
+- [ ] **Business details in the footer** — registered name, address, registration number and PAN/VAT number.
+- [ ] **Complaint contact** — a named person or desk, phone/email and how quickly you respond.
+
+**Personal information (Individual Privacy Act)**
+
+- [ ] **Ask before you collect** — consent for each purpose; consent checkbox on every form, unticked by default.
+- [ ] **Collect only what you need** — no extra fields "just in case".
+- [ ] **Never share or sell data without consent** — this includes passing form data to marketing tools.
+- [ ] **Cookie consent and third-party embeds** — analytics, pixels, chat widgets and video/map embeds load after consent and are listed in the policy.
+- [ ] **Protect the data** — HTTPS everywhere, access control, no personal data in URLs or logs.
+- [ ] **Children's data** — a parent or guardian's consent for minors.
+
+**Honest selling (Consumer Protection and Advertisement Acts)**
+
+- [ ] **No misleading claims** — no "Nepal's No. 1" or "best in Nepal" unless you can prove it.
+- [ ] **No fake countdown timers, fake discounts or false "only 2 left".**
+- [ ] **Full price up front** — VAT and delivery shown before checkout; no hidden charges.
+- [ ] **Remove fake reviews** — only genuine reviews; disclose paid ones.
+- [ ] **Check restricted ads** — alcohol, tobacco, medicines and health claims have extra limits.
+
+**Payments**
+
+- [ ] **Use licensed payment providers** — e.g. eSewa, Khalti, Fonepay, connectIPS or a bank gateway; never store card details yourself.
+- [ ] **No crypto payments or crypto trading features** — Nepal Rastra Bank treats cryptocurrency transactions as illegal.
+- [ ] **Issue proper bills** — VAT/PAN invoices for sales.
+
+**Content**
+
+- [ ] **Check image copyrights** — own it, license it, or use a clearly free source; keep the proof.
+- [ ] **Alt text on every image** — meaningful text, or `alt=""` for decoration.
+- [ ] **Nepali where it matters** — offer Nepali for key pages if your customers read it best.
+- [ ] **Check Nepali laws and flag risks** — before launch, list anything uncertain (payments, health or finance claims, children's data, user uploads, gaming or lottery-like features) for review.
+
+> [!TIP]
+> **Selling in both India and Nepal?** Follow the stricter rule of the two for
+> every item, show prices in each customer's currency, and name a complaint
+> contact for each country.
 
 ---
 
