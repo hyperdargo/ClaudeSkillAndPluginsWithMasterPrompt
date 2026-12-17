@@ -1,6 +1,6 @@
 # Website effects that don't feel like AI slop
 
-Ten signature effects from award-level sites, written up as techniques you can
+Twenty signature effects, written up as techniques you can
 rebuild. Most need a mouse, so open the reference sites on a computer.
 
 Each effect has a full recipe (mechanism, original starter code, touch and
@@ -10,8 +10,8 @@ reduced-motion fallbacks, performance budget, pitfalls, verification) in the
 
 Further down: [micro-interactions and UX laws](#️-micro-interactions-that-feel-right),
 [ten more designs](#-ten-more-designs-worth-stealing-the-idea-not-the-code),
-a [polish checklist](#-polish-checklist-before-you-call-it-done) and a
-launch checklists for websites in [India](#-launch-checklist-for-websites-in-india) and [Nepal](#-launch-checklist-for-websites-in-nepal).
+a [polish checklist](#-polish-checklist-before-you-call-it-done), a
+[ship checklist](#-ship-checklist-seo-trust-and-clean-code) and launch checklists for websites in [India](#-launch-checklist-for-websites-in-india) and [Nepal](#-launch-checklist-for-websites-in-nepal).
 
 | # | Effect | Reference site | Studio | Recipe |
 | --- | --- | --- | --- | --- |
@@ -142,6 +142,55 @@ must not hide the real text from screen readers.
 **Sharing**
 
 - [ ] **Meta tags + preview image** — title, description, canonical, `og:*` and `twitter:*`, and a 1200×630 preview image on every page.
+
+---
+
+## 🚀 Ship checklist (SEO, trust and clean code)
+
+Run this on every site before you hand it over. It sits alongside the polish
+checklist above and the legal checklists below.
+
+**Domain and pages**
+
+- [ ] **Custom domain** — no `*.vercel.app`, `*.netlify.app` or `*.pages.dev` URL in production; redirect `www` ↔ apex and HTTP → HTTPS.
+- [ ] **Custom 404 page** — on brand, with a search box or links home, returning a real 404 status.
+- [ ] **Thank-you page** — after every form, with next steps (and the conversion event fires here).
+- [ ] **Privacy policy** — linked in the footer and next to every form.
+- [ ] **Breadcrumbs** — on nested pages, with `BreadcrumbList` schema.
+- [ ] **Internal links** — every page links to related pages; no orphan pages.
+
+**Conversion and trust**
+
+- [ ] **Clear CTA above the fold** — one primary action, visible without scrolling on phone and desktop.
+- [ ] **Sticky mobile CTA** — a call/WhatsApp/book bar on phones that doesn't cover content or the cookie banner.
+- [ ] **Case studies section** — real results: problem, what you did, numbers.
+- [ ] **FAQ section** — real questions customers ask, with `FAQPage` schema.
+- [ ] **Real photos of you and the team** — no stock "business people".
+- [ ] **Response-time promise** — "We reply within 2 working hours", and keep it.
+- [ ] **Maps and directions** — embedded map (loaded after consent or on click) plus a "Get directions" link.
+- [ ] **Proper icons** — one icon set, consistent stroke and size; favicon, `apple-touch-icon` and web manifest icons.
+
+**SEO and sharing**
+
+- [ ] **Unique title on every page** — `Page – Brand`, ~50–60 characters.
+- [ ] **Meta description on every page** — ~140–160 characters, written for humans.
+- [ ] **Remove Vite/React default titles and favicons** — no "Vite + React" tab title anywhere.
+- [ ] **Canonical tags** — self-referencing canonical on every page; one URL per page.
+- [ ] **Social share images** — `og:image` / `twitter:image` at 1200×630 for every key page.
+- [ ] **Local business schema** — `LocalBusiness` (or a subtype) JSON-LD with name, address, phone, hours, geo; matches your Google Business Profile.
+- [ ] **robots.txt** — allows crawling of the live site, blocks staging, points to the sitemap.
+- [ ] **sitemap.xml** — every indexable page, submitted in Google Search Console.
+- [ ] **llms.txt** — a short Markdown map of the site for AI assistants.
+- [ ] **Alt text on images** — meaningful text, or `alt=""` for decoration.
+- [ ] **Google Analytics** (or a privacy-friendly alternative) — loaded after consent, with conversions tracked on the thank-you page.
+
+**Clean code**
+
+- [ ] **Fix the page source** — view source: real HTML content (SSR/SSG or prerendered), no empty `<div id="root">` for pages that must rank.
+- [ ] **Fix console errors** — zero errors and warnings in the browser console on every page.
+- [ ] **Remove production source maps** — don't ship `.map` files publicly (or upload them only to your error tracker).
+- [ ] **Reduce huge JavaScript bundles** — code-split routes, lazy-load heavy widgets; aim for < 200 KB JS (gzipped) on first load.
+- [ ] **Check the entire site for errors before finishing** — crawl every page for broken links, 404s, mixed content, missing titles; run Lighthouse on key pages.
 
 ---
 

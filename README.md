@@ -47,7 +47,7 @@ python scripts/install_skills.py --target ~/.claude/skills             # install
 | :---: | --- | --- |
 | 🧠 | [`skills/`](skills/) | **333** skill folders with their scripts, references and assets |
 | 🧩 | [`plugins/`](plugins/) | **15** upstream plugin install guides + the in-repo **`signature-web-effects`** plugin |
-| ✨ | [`WEBSITE-EFFECTS.md`](WEBSITE-EFFECTS.md) | **20** website effects, interaction rules, a polish checklist and India & Nepal launch checklists |
+| ✨ | [`WEBSITE-EFFECTS.md`](WEBSITE-EFFECTS.md) | **20** website effects, interaction rules, polish and ship (SEO) checklists, and India & Nepal launch checklists |
 | 📜 | [`MASTER-PROMPT.md`](MASTER-PROMPT.md) | The **v3.1** website & software engineering standard, with a plugin router (§2.5) |
 | 🛠️ | [`platform-skills/`](platform-skills/) | **18** Codex-only packages, kept out of the default installer |
 | 🗂️ | [`CATALOG.md`](CATALOG.md) · [`catalog.json`](catalog.json) | Clickable inventory, sources, upstream URLs and hashes |
